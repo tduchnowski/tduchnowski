@@ -15,4 +15,10 @@ Hi, I'm Tomasz
 I'm a Software Engineer primarily focused on backend.
 Not afraid of working in any language or stack, but I'm mainly writing Python, Go, C# these days.
 
-[linkedin](www.linkedin.com/in/tomasz-duchnowski-49a3062ab)
+Some of my bots/games for Telegram you can try:
+
+- [fact-or-fake](https://t.me/FactOrFakeGameBot) A multiplayer quiz game with True/False questions for Telegram
+- [lingo-cards-bot](https://t.me/LingoCardsBot) A Telegram bot for learning words in foreign languages
+
+Social:
+- [linkedin](www.linkedin.com/in/tomasz-duchnowski-49a3062ab)
