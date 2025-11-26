@@ -1,8 +1,4 @@
-## Hi there 👋
-
 <!--
-**tduchnowski/tduchnowski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
@@ -14,3 +10,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hi, I'm Tomasz
+
+I'm a Software Engineer primarily focused on backend.
+Not afraid of working in any language or stack, but I'm mainly writing Python, Go, C# these days.
+
+[linkedin](www.linkedin.com/in/tomasz-duchnowski-49a3062ab)
